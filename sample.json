@@ -1,0 +1,41 @@
+{
+  "tolerance_m": 75,
+  "baselines": [
+    {
+      "name": "Mill road",
+      "from_mm": [
+        0,
+        0
+      ],
+      "to_mm": [
+        100,
+        0
+      ],
+      "ground_m": 2000
+    },
+    {
+      "name": "Canal path",
+      "from_mm": [
+        0,
+        0
+      ],
+      "to_mm": [
+        0,
+        100
+      ],
+      "ground_m": 2200
+    },
+    {
+      "name": "Depot line",
+      "from_mm": [
+        5,
+        5
+      ],
+      "to_mm": [
+        65,
+        85
+      ],
+      "ground_m": 2100
+    }
+  ]
+}

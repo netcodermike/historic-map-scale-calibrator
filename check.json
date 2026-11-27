@@ -1,0 +1,35 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "scale_denominator": 21000.0,
+    "ground_metres_per_map_mm": 21.0,
+    "rms_residual_m": 81.65,
+    "baselines_outside_tolerance": 2,
+    "readings": [
+      {
+        "baseline": "Mill road",
+        "map_length_mm": 100.0,
+        "predicted_ground_m": 2100.0,
+        "residual_m": -100.0,
+        "outside_tolerance": true
+      },
+      {
+        "baseline": "Canal path",
+        "map_length_mm": 100.0,
+        "predicted_ground_m": 2100.0,
+        "residual_m": 100.0,
+        "outside_tolerance": true
+      },
+      {
+        "baseline": "Depot line",
+        "map_length_mm": 100.0,
+        "predicted_ground_m": 2100.0,
+        "residual_m": 0.0,
+        "outside_tolerance": false
+      }
+    ]
+  }
+}
