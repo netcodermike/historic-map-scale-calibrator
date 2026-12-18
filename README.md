@@ -19,3 +19,7 @@ Enter each landmark pair's two endpoints in the same map coordinate system, in m
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `largest_error_m`
+
+Report the largest absolute calibration residual in metres, rounded to three decimals. JSON input supports UTF-8 with or without a byte order mark.

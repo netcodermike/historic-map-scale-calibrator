@@ -55,6 +55,7 @@ def analyze(data):
         })
     rms = sqrt(fsum(residual ** 2 for residual in residuals) / len(residuals))
     return {
+        "largest_error_m": round(max(map(abs, residuals)), 3),
         "scale_denominator": round(metres_per_mm * 1000, 3),
         "ground_metres_per_map_mm": round(metres_per_mm, 6),
         "rms_residual_m": round(rms, 3),
@@ -68,7 +69,7 @@ if __name__ == "__main__":
     import sys
     try:
         path, = sys.argv[1:]
-        result = analyze(json.loads(Path(path).read_text(encoding="utf-8")))
+        result = analyze(json.loads(Path(path).read_text(encoding="utf-8-sig")))
         print(json.dumps(result, ensure_ascii=True, allow_nan=False))
     except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError) as error:
         print(f"Invalid input: {error}", file=sys.stderr)
